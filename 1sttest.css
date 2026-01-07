@@ -1,0 +1,142 @@
+body{
+    font-family:"Big Shoulders", sans-serif;
+    display: flex;
+   justify-content: center;
+   padding: 120px;
+   margin: 0;
+}
+.box{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 980px;
+    height: 500px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.box h3{
+    font-size: 40px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+.box p {
+    font-family: "Lexend Deca", sans-serif;
+    opacity: 0.7;
+    /* font-weight: 400; */
+    line-height: 1.8;
+}
+.box button{
+    padding: 10px 26px;
+    border: none;
+    border-radius: 25px;
+    background: hsl(0, 0%, 100%);
+    font-weight: bold;
+    cursor: pointer;
+    width: fit-content;
+    margin-top: auto;
+    align-self: flex-start;
+}
+.box button:hover{
+    background: hsl(0, 0%, 90%);
+}
+.sedan {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: hsl(31, 77%, 52%);
+    height: 500px;
+    padding-top: 150px;
+    padding-left: 40px;
+    color: white;
+    gap: 50px;
+}
+
+.sedan-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.sedan-content img{
+    width: 60px;
+}
+.suv{
+    flex: 1;
+    background: hsl(184, 100%, 22%);
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    padding-top: 150px;
+    padding-left: 40px;
+    color: white;
+    gap: 50px;  
+}
+.suv-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.suv-content img{
+    width: 60px;
+}
+.luxury{
+    flex: 1;
+    background:  hsl(179, 100%, 13%);
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    height: 500px;
+    padding-top: 150px;
+    padding-left: 40px;
+    color: white;
+    gap: 50px;
+}
+.luxury-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.luxury-content img{
+    width: 60px;
+}
+.l-sedan {
+    color: hsl(31, 77%, 52%);
+}
+.l-suv{
+    color: hsl(184, 100%, 22%);
+}
+.l-luxury{
+    color: hsl(179, 100%, 13%);
+}
+.s-img, .u-img, .l-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sedan-description {
+    margin: 0;
+}
+.suv-description {
+    margin: 0;
+}
+.luxury-description {
+    margin: 0;
+}
+@media screen and (max-width: 768px){
+    body{
+        padding: 20px;
+    }
+    .box{
+        flex-direction: column;
+        align-items: center;
+    }
+    .box{
+        width: 100%;
+        max-width: 350px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+    }
+    .box h3{
+        margin-bottom: 0;
+    }
+}
